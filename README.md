@@ -78,3 +78,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduc
 ## License
 
 This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+
+## Coursera Assignment
+
+This repository is created as part of the Introduction to Git and GitHub course assignment to demonstrate Git CLI workflows and pull request processes.
